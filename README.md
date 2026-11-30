@@ -39,7 +39,8 @@ cargo test
 ## Installation
 
 1. Copy `target/release/hachimi_music.dll` into your game's Hachimi plugins folder (typically `<game_dir>/hachimi/plugins/hachimi_music.dll`).
-2. Launch the game once (or create `<game_dir>/hachimi/music/`) — the plugin initializes `<game_dir>/hachimi/music/` and generates a default `config.json`.
+2. Add plugin into Hachimi's `config.json`/`plugins` field
+3. Launch the game once (or create `<game_dir>/hachimi/music/`) — the plugin initializes `<game_dir>/hachimi/music/` and generates a default `config.json`.
 
 ## Usage & Configuration
 
